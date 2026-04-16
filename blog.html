@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog - My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-logo">Portfolio</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="blog.html" class="active">Blog</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="blog.html">Blog</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1>My Blog</h1>
+      <p>Articles I've written about web technologies and design.</p>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section class="section">
+    <div class="container">
+      <div class="blog-grid">
+
+        <!-- Blog Card 1 - Replace this with your actual Medium post -->
+        <div class="blog-card">
+          <div class="blog-tag">Web Development</div>
+          <h3 class="blog-title">My Article on Medium</h3>
+          <p class="blog-excerpt">
+            I wrote an article about a topic I studied in class. Click the button
+            below to read the full article on Medium.
+          </p>
+          <div class="blog-meta">
+            <span>April 2025</span>
+            <span>3 min read</span>
+          </div>
+          <!-- IMPORTANT: Replace the href below with your actual Medium article link -->
+          <a href="https://medium.com/@yourusername/your-article-title" target="_blank" class="btn blog-btn">
+            Read on Medium &#8599;
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Your Name. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
